@@ -9,10 +9,6 @@ int mian(){    //starting of the program
     return 0;   //ends the program
 }
 
-dog::dog(int s, string f, string n){    //constructs the base class by this 
-    size=s;    //assigns s to a variable called size
-    food=f;     // assigns f to a variable called food
-    name=n;     // assigns n to a varivake called name
 }
 bool dog:: sameSizeDog(dog a, dog b){       //compares teh sizes of two dogs
     if(a.size==b.size){     //checks if these dogs have the same size
