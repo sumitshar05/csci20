@@ -4,8 +4,8 @@
 using namespace std;
 class dog {    //creates a bass class named dog 
 private:        //cannot be directly accessed
-    string name;    //stores the name of the dog
-    sting food;        //stores the food of the dog
+    int name;    //stores the name of the dog
+    int food;        //stores the food of the dog
     int size;    //stores the size of the dog
 public:        //allows access
 Dog(int s, string f, string n);        //dogs variable
