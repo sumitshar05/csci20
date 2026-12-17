@@ -16,3 +16,8 @@ dog::dog(int s, string f, string n){    //constructs the base class by this
 bool sameSizeDog(dog a, dog b);        //compares the size of the dog
 bool sameNameDog(dog a,dog b);        //compares the name of the dog
 };
+class dogBreed;public dog {
+private:
+string breed
+public:
+bool sameDogDetails(dogBreed a, dogBreed b)
